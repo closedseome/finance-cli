@@ -1,0 +1,12 @@
+[
+  {"amount": 50000.0, "category": "зарплата", "date": "2026-11-05", "type": "income", "description": "Зарплата за ноябрь"},
+  {"amount": 15000.0, "category": "аренда", "date": "2026-11-06", "type": "expense", "description": "Аренда квартиры"},
+  {"amount": 3500.0, "category": "продукты", "date": "2026-11-10", "type": "expense", "description": "Покупка продуктов"},
+  {"amount": 1200.0, "category": "транспорт", "date": "2026-11-12", "type": "expense", "description": "Проездной"},
+  {"amount": 5000.0, "category": "развлечения", "date": "2026-11-15", "type": "expense", "description": "Кино и кафе"},
+  {"amount": 2500.0, "category": "продукты", "date": "2026-11-18", "type": "expense", "description": "Супермаркет"},
+  {"amount": 7000.0, "category": "фриланс", "date": "2026-11-20", "type": "income", "description": "Небольшой заказ"},
+  {"amount": 900.0, "category": "транспорт", "date": "2026-11-22", "type": "expense", "description": "Такси"},
+  {"amount": 1800.0, "category": "здоровье", "date": "2026-11-24", "type": "expense", "description": "Аптека"},
+  {"amount": 2200.0, "category": "развлечения", "date": "2026-11-27", "type": "expense", "description": "Подписки и игры"}
+]
