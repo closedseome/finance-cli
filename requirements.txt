@@ -1,0 +1,4 @@
+# Runtime: Python 3.10+ standard library only.
+# Development and verification tools:
+pytest>=8.0
+coverage>=7.0

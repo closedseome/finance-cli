@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finance-cli-student-project"
+version = "1.0.0"
+description = "A modular command-line personal finance tracker"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "closedseome"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "coverage>=7.0"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.coverage.run]
+source = ["financecli"]
+branch = true
+omit = ["*/__init__.py"]

@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+.mypy_cache/
+.ruff_cache/
+data/app.log
+data/output.json
+data/analyze.json
+data/stats.json
+data/csv-stats.json
+profiling/*.prof
+profiling/*.txt
+build/
+dist/
+*.egg-info/
+
+# Local verification outputs
+data/check_*.json
+data/error.json
+presentation/*_backup.pptx
